@@ -1,0 +1,60 @@
+:root {
+    --vermelho: #ff2020;
+    --preto: #080808;
+    --verde: #00ff66;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+body {
+    background: var(--preto);
+    color: var(--vermelho);
+    font-family: 'Share Tech Mono', monospace;
+    overflow-x: hidden;
+}
+
+
+body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 999;
+
+    background: repeating-linear-gradient(
+        transparent 0px,
+        rgba(255,0,0,.035) 2px,
+        transparent 4px
+    );
+}
+.hero {
+    min-height: 85vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 30px;
+}
+
+.hero h1 {
+    font-size: clamp(35px, 8vw, 90px);
+    text-shadow: 0 0 25px red;
+
+    animation: glitch 2s infinite;
+}
+
+footer {
+    border-top: 1px solid red;
+
+    padding: 30px;
+    text-align: center;
+
+    color: #777;
+    line-height: 2;
+}
